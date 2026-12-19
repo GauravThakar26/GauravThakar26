@@ -9,7 +9,7 @@
 
 ## 👨‍💻 About Me
 
-- QA Engineer with **3+ years experience**
+- QA Engineer with **4+ years experience**
 - Skilled in **Manual Testing and Automation Testing**
 - Automation using **Selenium + Java + TestNG**
 - API Testing using **Postman**
