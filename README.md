@@ -63,7 +63,7 @@
 
 
 - LinkedIn: https://www.linkedin.com/in/gaurav-thakar-6418991b7
-- Email: gauravthakar1997@outlook.com
+- Email: gauravthakar5753@gmail.com
 
 ---
 
