@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Gaurav Thakar</h1>
-<h3 align="center">QA Engineer | Automation Test Engineer | Selenium | API Testing</h3>
+<h3 align="center">Quality Assurance Executive | Selenium | API Testing</h3>
 
 <p align="center">
 <img src="https://readme-typing-svg.herokuapp.com/?lines=QA+Engineer;Automation+Tester;Selenium+Developer;API+Testing+Enthusiast&center=true&width=500&height=50">
