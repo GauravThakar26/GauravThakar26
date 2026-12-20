@@ -29,7 +29,7 @@
 
 ## 📂 Featured Projects
 
-### 🔹 AI Testing Agent (Playwright + TypeScript + Multi-Agent AI)
+### 🔹 [AI Testing Agent (Playwright + TypeScript + Multi-Agent AI)](https://github.com/GauravThakar26/ai-testing-agent)
 
 * Autonomous testing pipeline across **Web UI, REST/GraphQL APIs, and codebase test suites** using a bounded Plan–Act–Observe loop.
 
